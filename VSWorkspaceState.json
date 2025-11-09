@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\analytics",
+    "\\analytics\\report_charts",
+    "\\cli",
+    "\\dashboard",
+    "\\data",
+    "\\docker",
+    "\\env",
+    "\\tests",
+    "\\venv"
+  ],
+  "PreviewInSolutionExplorer": false
+}

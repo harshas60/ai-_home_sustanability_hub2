@@ -1,0 +1,74 @@
+AI Home Sustainability Hub - Database Migrations
+================================================
+
+This folder contains Alembic migrations for managing the database schema
+for the AI Home Sustainability Hub backend.
+
+Table of Contents
+-----------------
+1. Overview
+2. Setup
+3. Commands
+4. Creating New Migrations
+5. Applying Migrations
+6. Notes
+
+---------------------------------------------------------------
+1. Overview
+---------------------------------------------------------------
+- Alembic is used for database migrations.
+- The database URL is configured in backend/db/database.py
+- SQLAlchemy models are in backend/db/database.py
+- Initial tables include:
+    - energy_usage
+    - water_usage
+    - alerts
+
+---------------------------------------------------------------
+2. Setup
+---------------------------------------------------------------
+1. Install dependencies:
+    pip install alembic sqlalchemy
+
+2. Ensure the database file exists (SQLite by default):
+    backend/data/home_sustainability.db
+   or Alembic will create it on first migration.
+
+---------------------------------------------------------------
+3. Commands
+---------------------------------------------------------------
+# Initialize Alembic (already done)
+alembic init backend/migrations
+
+# Check current database revision
+alembic current
+
+# Create a new migration file based on model changes
+alembic revision --autogenerate -m "Message describing changes"
+
+# Apply migrations to update database
+alembic upgrade head
+
+# Rollback last migration
+alembic downgrade -1
+
+# View migration history
+alembic history
+
+---------------------------------------------------------------
+4. Creating New Migrations
+---------------------------------------------------------------
+1. Make changes to your SQLAlchemy models in backend/db/database.py
+2. Run:
+    alembic revision --autogenerate -m "Describe your change"
+3. Check the generated migration file in:
+    backend/migrations/versions/
+4. Apply the migration:
+    alembic upgrade head
+
+---------------------------------------------------------------
+5. Notes
+---------------------------------------------------------------
+- Use descriptive messages for migration files.
+- Always backup your database before applying destructive migrations.
+- For production, replace SQLite URL with PostgreSQL or MySQL in database.py

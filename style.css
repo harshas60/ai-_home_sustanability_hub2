@@ -1,0 +1,59 @@
+/* style.css */
+/* ----------------------------- */
+/* Basic Styling for Dashboard */
+/* ----------------------------- */
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h1, h2, h3 {
+    color: #2f3640;
+}
+
+.chart-container {
+    margin: 30px 0;
+}
+
+button {
+    background-color: #44bd32;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #4cd137;
+}
+
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.alert-energy {
+    background-color: #ff7979;
+    color: white;
+}
+
+.alert-water {
+    background-color: #70a1ff;
+    color: white;
+}

@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  sustainability-hub:
+    build: .
+    container_name: ai_sustainability_hub
+    restart: always
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./backend:/app/backend
+      - ./data:/app/data
+      - ./models:/app/models
+    environment:
+      - FLASK_APP=backend.app
+      - FLASK_ENV=development
+      - ENERGY_THRESHOLD=10.0
+      - WATER_THRESHOLD=500.0
+    command: flask run --host=0.0.0.0 --port=5000
